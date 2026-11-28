@@ -26,7 +26,7 @@
 // line from (0, 0) to (D_est, kF), where D_est comes from the multiset
 // lower bound times the stable measured ratio, and widens on a miss;
 // the emitter writes each patch line with a single capacity check.
-// The module starts with 320 pages (20 MiB) of memory, so the input
+// The module starts with 384 pages (24 MiB) of memory, so the input
 // buffer, the line arrays and the V table never grow the memory while
 // a set is being solved.
 //
